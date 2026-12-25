@@ -194,7 +194,7 @@ npm run test:e2e
 # 기대 결과: 타입·단위·axe·줄 수·Vite build·실제 Tab 학습 흐름 모두 통과
 
 # 시각/무결성 detector (변경된 TSX target에 대해 한 번)
-node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/features/perspective/AlternativeComparison.tsx src/features/opinion/OpinionSummary.tsx src/navigation/StageFocusRegion.tsx src/updates/UpdateHistoryButton.tsx
+node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/features/perspective/AlternativeComparison.tsx src/features/opinion/OpinionSummary.tsx src/navigation/StageFocusRegion.tsx src/updates/UpdateHistoryButton.tsx
 # 기대 결과: detector 결과를 report에 기록하고 false positive와 실제 이슈를 분리
 ```
 

@@ -67,7 +67,7 @@
 - 기존 CSS 파일과 네이티브 HTML 요소 재사용
 - 새 런타임 의존성 없음, 기존 `node_modules`와 package lock 변경 없음
 
-지원 역할 상태(2026-08-30 재실행): `impeccable`(`/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md`), `ui-ux-pro-max`(`/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md`), `redesign-existing-projects`(`/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md`), `imagegen`(`/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`)을 모두 읽었습니다. `ui-ux-pro-max`는 Skill 카탈로그에는 노출되지 않았지만 설치 경로의 `SKILL.md`와 검색 CLI를 확인했습니다. 이미지 자산 사용처가 없으므로 `imagegen` 생성은 실행하지 않습니다.
+지원 역할 상태(2026-08-30 재실행): `impeccable`(`~/.codex/skills/impeccable/SKILL.md`), `ui-ux-pro-max`(`~/.codex/skills/ui-ux-pro-max/SKILL.md`), `redesign-existing-projects`(`~/.codex/skills/redesign-existing-projects/SKILL.md`), `imagegen`(`~/.codex/skills/imagegen/SKILL.md`)을 모두 읽었습니다. `ui-ux-pro-max`는 Skill 카탈로그에는 노출되지 않았지만 설치 경로의 `SKILL.md`와 검색 CLI를 확인했습니다. 이미지 자산 사용처가 없으므로 `imagegen` 생성은 실행하지 않습니다.
 
 ## Spec
 
@@ -346,7 +346,7 @@ npm run build
 
 - `npm run test:unit -- src/app/App.test.tsx src/styles/ui-contract.test.ts`가 통과하고 기존 242개 이상 단위 테스트가 회귀하지 않습니다.
 - `npx playwright test tests/e2e/redesign.spec.ts`가 skip link, hover·active, 320/375px overflow 계약을 통과합니다.
-- `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/styles/global.css src/styles/responsive.css` 결과가 side-tab 경고 0건입니다.
+- `node ~/.codex/skills/impeccable/scripts/detect.mjs --json src/app/App.tsx src/styles/global.css src/styles/responsive.css` 결과가 side-tab 경고 0건입니다.
 - `npm run lint`, `npm run test:a11y`, `npm run check:lines`, `npm run build`가 모두 통과하고 변경 소스 파일은 500줄 미만입니다.
 
 실행 결과:

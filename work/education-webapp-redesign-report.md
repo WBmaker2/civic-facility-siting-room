@@ -84,7 +84,7 @@ Vitest 실행 중 jsdom의 `HTMLCanvasElement.getContext()` 미구현 경고가 
 | `npm run test:e2e` | 11개 테스트 통과 (전체 학습 흐름·키보드·모바일·privacy·리디자인 계약) |
 | `npx playwright test tests/e2e/redesign.spec.ts --reporter=list` | 4개 테스트 통과 (단계 포커스·표 overflow·200% 확대·skip/포인터 상태) |
 | `git diff --check` | 공백 오류 0 |
-| `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json ...` | 마지막 UI 대상 스캔에서 mechanical finding `[]`; side-tab 경고 제거 확인 |
+| `node ~/.codex/skills/impeccable/scripts/detect.mjs --json ...` | 마지막 UI 대상 스캔에서 mechanical finding `[]`; side-tab 경고 제거 확인 |
 
 Vitest·axe 실행 중 jsdom의 `HTMLCanvasElement.getContext()` 미구현 경고가 있었지만 실패는 없었습니다. 브라우저 자동 검증은 375px 좁은 화면을 포함하며 문서 가로 overflow 0, 표·지도 내부 overflow만 허용하는 기존 계약을 계속 통과했습니다.
 

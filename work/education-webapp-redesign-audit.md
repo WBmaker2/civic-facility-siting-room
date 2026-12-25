@@ -97,16 +97,16 @@
 
 | 역할 | 상태 | 근거 |
 |---|---|---|
-| `impeccable` | available/read | `/Users/kimhongnyeon/.codex/skills/impeccable/SKILL.md` |
-| `ui-ux-pro-max` | available/read | `/Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md` 및 `search.py` 검색 실행 |
-| `redesign-existing-projects` | available/read | `/Users/kimhongnyeon/.codex/skills/redesign-existing-projects/SKILL.md` |
+| `impeccable` | available/read | `~/.codex/skills/impeccable/SKILL.md` |
+| `ui-ux-pro-max` | available/read | `~/.codex/skills/ui-ux-pro-max/SKILL.md` 및 `search.py` 검색 실행 |
+| `redesign-existing-projects` | available/read | `~/.codex/skills/redesign-existing-projects/SKILL.md` |
 | `imagegen` | available/read, 생성 not run | 이미지 import·`url()`·`srcset` 사용처 없음 |
 | 프로젝트 `AGENTS.md` | 없음 | 저장소·상위 `/Volumes/ External Drive 256G/Dev2` 검색 결과 없음 |
 | `EDUCATION_DESIGN.md` | 없음 | 저장소·상위 `/Volumes/ External Drive 256G/Dev2` 검색 결과 없음 |
 
 ### 새로 확인한 개선점
 
-- `node /Users/kimhongnyeon/.codex/skills/impeccable/scripts/detect.mjs --json ...`에서 `src/styles/global.css`의 `.selected-mission-summary`와 `.comparison-sentence-prompt`에 `border-left: 4px` side-tab 경고가 각각 보고되었습니다. 강조 의미는 유지하되 상단 accent로 바꾸는 P1 품질 수정으로 분류했습니다.
+- `node ~/.codex/skills/impeccable/scripts/detect.mjs --json ...`에서 `src/styles/global.css`의 `.selected-mission-summary`와 `.comparison-sentence-prompt`에 `border-left: 4px` side-tab 경고가 각각 보고되었습니다. 강조 의미는 유지하되 상단 accent로 바꾸는 P1 품질 수정으로 분류했습니다.
 - 버튼에 hover·pressed 피드백이 없어 포인터 사용자가 상태 변화를 확인하기 어렵고, 첫 키보드 이동을 위한 skip link가 없습니다. 기능·콘텐츠를 바꾸지 않는 P1 상호작용 보강으로 분류했습니다.
 - `ui-ux-pro-max`의 React 검색 결과가 Testing Library의 역할 기반 쿼리와 44px 터치 영역·visible focus·reduced-motion을 요구합니다. 현재 테스트·토큰 계약과 일치하므로 새 런타임 의존성은 추가하지 않습니다.
 
